@@ -5,7 +5,7 @@ st.title("test")
 
 data = {
     "Name": ["Alice", "Bob", "Charlie"],
-    "view": ["Open Page 1", "Open Page 2", "Open Page 3"],
+    "Keuze": ["A","A","B"],
     "Age": [25, 32, 45],
     "Score": [85, 90, 78],
 }
@@ -19,8 +19,8 @@ PAGE_MAP = {
 }
 
 # Filterable dataframe (reset_index ensures row numbers match ButtonColumnClickState.row)
-selected_names = st.multiselect("Filter by Name", options=df["Name"], default=df["Name"])
-filtered_df = df[df["Name"].isin(selected_names)].reset_index(drop=True)
+selected_names = st.multiselect("Filter by keuze", options=df["Keuze"].unique(), default=df["Keuze"].unique())
+filtered_df = df[df["Keuze"].isin(selected_names)].reset_index(drop=True)
 
 
 def handle_view(current_df):
