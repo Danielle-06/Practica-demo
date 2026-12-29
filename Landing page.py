@@ -3,13 +3,9 @@ import streamlit as st
 
 st.title("test")
 
-data = {
-    "Name": ["Alice", "Bob", "Charlie"],
-    "Keuze": ["A","A","B"],
-    "Age": [25, 32, 45],
-    "Score": [85, 90, 78],
-}
-df = pd.DataFrame(data)
+data = pd.read_csv("Streamlit test.csv")
+
+# df = pd.DataFrame(data)
 
 # Map each Name to its target page file
 PAGE_MAP = {
