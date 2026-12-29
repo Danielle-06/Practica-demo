@@ -1,4 +1,6 @@
-Naam,Annabelle,Boris,Charlie,Donald,Evelien
-Keuze,A,A,B,A,B
-Leeftijd,25,24,30,19,21
-Score,2,5,4,3,2
+Naam,Keuze,Leeftijd,Score
+Annabelle,A,25,2
+Boris,A,24,5
+Charlie,B,30,4
+Donald,A,19,3
+Evelien,B,21,2

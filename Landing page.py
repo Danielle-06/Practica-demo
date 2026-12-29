@@ -3,10 +3,9 @@ import streamlit as st
 
 st.title("test")
 
-data = pd.read_csv("Streamlit test.csv")
-
-# df = pd.DataFrame(data)
-
+raw = pd.read_csv("Streamlit test.csv", sep=";", header=None).T
+raw.columns = raw.iloc[0].str.strip()
+df = raw[1:].reset_index(drop=True)
 # Map each Name to its target page file
 PAGE_MAP = {
     "Alice": "Page 1.py",
